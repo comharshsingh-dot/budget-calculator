@@ -1,0 +1,214 @@
+
+/* ======= Base styles ======= */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  margin: 0;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #1b5e20, #4caf50);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  color: #333;
+}
+
+/* ======= Container ======= */
+.container {
+  max-width: 520px;
+  width: 100%;
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.15),
+    0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.container:hover {
+  box-shadow:
+    0 12px 28px rgba(0, 0, 0, 0.25),
+    0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* ======= Titles ======= */
+h1, h2 {
+  color: #007BFF;
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ======= Form ======= */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+  justify-content: center;
+}
+
+form input[type="text"],
+form input[type="number"],
+form select {
+  flex: 1 1 140px;
+  min-width: 140px;
+  padding: 12px 14px;
+  border: 2px solid #007BFF;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form input[type="number"]:focus,
+form select:focus {
+  border-color: #004085;
+  outline: none;
+}
+
+form button {
+  flex: 1 1 100px;
+  min-width: 100px;
+  background: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 0;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,123,255,0.3);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+form button:hover {
+  background: #0056b3;
+  box-shadow: 0 6px 18px rgba(0,86,179,0.5);
+}
+
+/* ======= Filter and Clear ======= */
+.filter-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.filter-container label {
+  font-weight: 700;
+  color: #007BFF;
+  min-width: 100px;
+}
+
+.filter-container select {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 2px solid #007BFF;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.filter-container select:focus {
+  border-color: #004085;
+  outline: none;
+}
+
+#clear-all {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(220, 53, 69, 0.4);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  min-width: 140px;
+  text-align: center;
+}
+
+#clear-all:hover {
+  background: #a71d2a;
+  box-shadow: 0 6px 18px rgba(167, 29, 42, 0.6);
+}
+
+/* ======= Expense List ======= */
+#expense-list {
+  list-style: none;
+  padding-left: 0;
+  max-height: 320px;
+  overflow-y: auto;
+  border-top: 2px solid #007BFF;
+  border-bottom: 2px solid #007BFF;
+  border-radius: 0 0 16px 16px;
+  background: #e8f5e9; /* very light green */
+  box-shadow: inset 0 0 10px rgba(46,125,50,0.1);
+}
+
+#expense-list li {
+  background: white;
+  margin: 10px 15px;
+  padding: 14px 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 17px;
+  box-shadow:
+    0 2px 6px rgba(46, 125, 50, 0.15);
+  transition: box-shadow 0.3s ease;
+}
+
+#expense-list li:hover {
+  box-shadow:
+    0 4px 12px rgba(46, 125, 50, 0.3);
+}
+
+#expense-list li span {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+#expense-list li span .category {
+  color: #1b5e20;
+  font-style: italic;
+  font-weight: 500;
+  margin-left: 12px;
+  font-size: 14px;
+}
+
+#expense-list li button {
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  padding: 6px 11px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+  transition: background 0.3s ease, transform 0.15s ease;
+  box-shadow: 0 2px 8px rgba(255,77,77,0.3);
+}
+
+#expense-list li button:hover {
+  background: #b30000;
+  transform: scale(1.1);
+}
+
+/* ======= Total ======= */
+#total-amount {
+  color: #388e3c;
+  font-weight: 700;
+  font-size: 28px;
+  margin-top: 30px;
+  text-align: center;
+  letter-spacing: 1.2px;
+  text-shadow: 1px 1px 2px rgba(56,142,60,0.5);
+  user-select: none;
+}
