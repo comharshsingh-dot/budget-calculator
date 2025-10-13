@@ -81,7 +81,7 @@ form button {
   font-weight: 700;
   font-size: 16px;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(0,123,255,0.3);
+  box-shadow: 0 4px 12px rgba(70,123,255,0.3);
   transition: background 0.3s ease, box-shadow 0.3s ease;
 }
 
